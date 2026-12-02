@@ -7,15 +7,54 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <!-- Шапка з назвою застосунку -->
+    <header>
+        <h1>Вікторина</h1>
+        <nav aria-label="Основна навігація">
+            <a href="#questions">Питання</a>
+            <a href="#results">Результати</a>
+        </nav>
+    </header>
 
-    <!-- Блок поточного питання й варіантів відповіді -->
+    <main>
+        <section id="questions">
+            <h2>Поточне питання</h2>
+            <p>Питання №1</p>
+            <form>
+                <fieldset>
+                    <legend>Оберіть одну правильну відповідь</legend>
+                    <div>
+                        <input type="radio" id="answer-1" name="answer" value="1">
+                        <label for="answer-1">Варіант відповіді 1</label>
+                    </div>
+                    <div>
+                        <input type="radio" id="answer-2" name="answer" value="2">
+                        <label for="answer-2">Варіант відповіді 2</label>
+                    </div>
+                    <div>
+                        <input type="radio" id="answer-3" name="answer" value="3">
+                        <label for="answer-3">Варіант відповіді 3</label>
+                    </div>
+                </fieldset>
+                <button type="submit">Відповісти</button>
+            </form>
+        </section>
 
-    <!-- Блок прогресу проходження -->
+        <section id="results">
+            <h2>Історія спроб</h2>
+            <article>
+                <h3>1 грудня 2026 року — 3 з 5</h3>
+                <p>Результат останньої спроби: 60% правильних відповідей.</p>
+            </article>
+            <article>
+                <h3>30 листопада 2026 року — 4 з 5</h3>
+                <p>Результат попередньої спроби: 80% правильних відповідей.</p>
+            </article>
+        </section>
+    </main>
 
-    <!-- Блок результатів / історії спроб -->
-
-    <!-- Підвал -->
+    <footer>
+        <p>Навчальний проєкт «Вікторина». Автор: Ганна Малишева, група ІП-з51. 2026 рік.</p>
+    </footer>
 
     <script src="js/app.js"></script>
 </body>
