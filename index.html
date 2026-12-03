@@ -16,24 +16,24 @@
     </header>
 
     <main>
-        <section id="questions">
+        <section id="questions" class="card question-card">
             <h2>Поточне питання</h2>
             <p>Питання №1</p>
             <form>
                 <fieldset>
                     <legend>Оберіть одну правильну відповідь</legend>
-                    <div>
-                        <input type="radio" id="answer-1" name="answer" value="1">
-                        <label for="answer-1">Варіант відповіді 1</label>
-                    </div>
-                    <div>
-                        <input type="radio" id="answer-2" name="answer" value="2">
-                        <label for="answer-2">Варіант відповіді 2</label>
-                    </div>
-                    <div>
-                        <input type="radio" id="answer-3" name="answer" value="3">
-                        <label for="answer-3">Варіант відповіді 3</label>
-                    </div>
+                    <label class="answer">
+                        <input type="radio" name="answer" value="1">
+                        Варіант відповіді 1
+                    </label>
+                    <label class="answer">
+                        <input type="radio" name="answer" value="2">
+                        Варіант відповіді 2
+                    </label>
+                    <label class="answer">
+                        <input type="radio" name="answer" value="3">
+                        Варіант відповіді 3
+                    </label>
                 </fieldset>
                 <button type="submit">Відповісти</button>
             </form>
@@ -41,11 +41,11 @@
 
         <section id="results">
             <h2>Історія спроб</h2>
-            <article>
+            <article class="card history-card">
                 <h3>1 грудня 2026 року — 3 з 5</h3>
                 <p>Результат останньої спроби: 60% правильних відповідей.</p>
             </article>
-            <article>
+            <article class="card history-card">
                 <h3>30 листопада 2026 року — 4 з 5</h3>
                 <p>Результат попередньої спроби: 80% правильних відповідей.</p>
             </article>

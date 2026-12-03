@@ -1,2 +1,105 @@
-/* Стилі застосунку «Вікторина».
-   Наповнюватимуться в наступних практикумах. */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #2b1a3d;
+    background-color: #f6f1fb;
+}
+
+header {
+    background: linear-gradient(90deg, #5a189a, #7b2cbf);
+    padding: 16px 24px;
+    border-bottom: 4px solid #ffc300;
+}
+
+header h1 {
+    margin: 0 0 8px;
+    font-size: 2rem;
+    color: #ffffff;
+}
+
+nav a {
+    margin-right: 16px;
+    color: #ffc300;
+    text-decoration: none;
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 24px 16px;
+}
+
+section {
+    margin-bottom: 32px;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 1px solid #d9c6ee;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(90, 24, 154, 0.15);
+    margin-bottom: 16px;
+}
+
+.question-card {
+    padding: 32px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.question-card fieldset {
+    border: none;
+    margin: 0 0 16px;
+    padding: 0;
+}
+
+.answer {
+    display: block;
+    padding: 12px;
+    margin-bottom: 8px;
+    border: 1px solid #7b2cbf;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.answer:hover {
+    background-color: #ffe08a;
+}
+
+.question-card button {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    background-color: #ffc300;
+    color: #2b1a3d;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.history-card {
+    padding: 10px;
+}
+
+.history-card h3 {
+    margin: 0 0 4px;
+    color: #5a189a;
+}
+
+.history-card p {
+    margin: 0;
+}
+
+footer {
+    padding: 16px;
+    font-size: 0.875rem;
+    color: #7a6a8a;
+    text-align: center;
+}
